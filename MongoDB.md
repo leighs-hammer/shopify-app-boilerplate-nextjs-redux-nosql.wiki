@@ -4,7 +4,7 @@ Simply creating an account, whitelisting access ( all IP's unfortunately as we d
 
 load you connection string to you `.env` => `MONGO_DB_CONNECTION_STRING` this will be used for connection to the database. 
 
-Setting the `APP_NAME_KEY` for local development, and using `now secrets add APP_NAME_KEY_SOMETHING` then referencing this int he now.json will allow you to create two databases one for staging and one for production on the same cluster. 
+Setting the `APP_NAME_KEY` for local development, and using `now secrets add APP_NAME_KEY_SOMETHING` then referencing this in the now.json will allow you to create two databases one for staging and one for production on the same cluster. 
 
 You can also set the `dbRoot` in `/_config/config.ts` this works in conjuntion with the above: 
 
